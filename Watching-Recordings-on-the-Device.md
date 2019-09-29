@@ -1,0 +1,3 @@
+# Watching Recordings on the Device
+
+When you select "Watch" for a recording within Argus TV Remote, Argus TV Remote will launch the recording on your device, and the system will then ask you to select a player from those installed on the device that can play back that type of recording. To watch recordings on your device, you must have installed a video player that supports the file type of your recordings (typically either MPEG2 or MPEG4 ".ts" files), and is able to read from the network shares where your recordings are stored. I have had the most success with either Kodi (for Android), VLC, or the Archos video player.
