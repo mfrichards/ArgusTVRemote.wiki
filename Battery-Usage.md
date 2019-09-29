@@ -1,0 +1,3 @@
+# Note on Battery Usage
+
+After casting a recording or live TV stream from your device to Kodi, Argus TV Remote will continue to run in the background and monitor the recording as long as you leave the remote control window open. This occurs even if you switch apps or turn off the screen on your device. This is necessry to display program and time info, and to update the last played position in Argus TV. If you are concerned about battery usage, you can turn off this monitoring by closing the remote control window either by selecting the "X" button on the remote, or closing the notification that appears when a recording is being monitored.
